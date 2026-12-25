@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZPathify - Privacy Policy</title>
+  <style>
+    body { max-width: 720px; margin: 0 auto; padding: 24px 16px; font-family: system-ui, sans-serif; line-height: 1.6; color: #222; background: #fff; }
+    h1, h2, h3 { line-height: 1.25; }
+    hr { margin: 40px 0; }
+  </style>
+</head>
+<body>
+  <h1>ZPathify Privacy Policy</h1>
+  <p>Last updated: December 24, 2026 · <a href="#es">Español</a></p>
+
+  <h2>Single purpose</h2>
+  <p>ZPathify is a browser extension that lets developers select an element on the current web page with a click. It gets that element's path and identifiers and builds a ready-to-paste prompt, copied to the clipboard, so an AI coding assistant can change that exact element.</p>
+
+  <h2>Data the extension reads</h2>
+  <p>Only after you open the extension and press "Select element":</p>
+  <ul>
+    <li><strong>Website content:</strong> the text, HTML and page URL of the element you pick, its XPath, CSS selector and ID, and the detected framework.</li>
+    <li><strong>User activity:</strong> your click on the element, and the page's fetch/XHR requests made after that click, to identify related API endpoints.</li>
+  </ul>
+
+  <h2>How the data is used and stored</h2>
+  <ul>
+    <li>It is used only to show the captured element and to generate the prompt.</li>
+    <li>The last captured element and your prompt options are saved locally on your device (<code>chrome.storage.local</code>). A new capture replaces the previous one. Removing the extension deletes this data.</li>
+    <li>ZPathify does not send any data to any server.</li>
+    <li>The prompt is copied to your clipboard. If you paste it into another service, that service's privacy policy applies. Review it first: page text or URLs may contain sensitive information.</li>
+  </ul>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><strong>activeTab:</strong> access to the current tab only when you click the extension and select an element. It does not access other tabs and does not run in the background.</li>
+    <li><strong>scripting:</strong> injects the element picker and the technology detection into the active tab. All code is bundled in the extension; no remote code is executed.</li>
+    <li><strong>storage:</strong> saves the last captured element and your prompt options locally.</li>
+  </ul>
+
+  <h2>Sharing and limited use</h2>
+  <p>We do not sell or transfer user data to third parties, do not use it for purposes unrelated to the single purpose above, and do not use it to determine creditworthiness or for lending. The use of information complies with the <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data-faq">Chrome Web Store User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>Changes and contact</h2>
+  <p>Changes to this policy are published on this page. Contact: <a href="https://github.com/FredPizarro">github.com/FredPizarro</a>.</p>
+
+  <hr>
+
+  <section id="es" lang="es">
+    <h1>Política de privacidad de ZPathify</h1>
+    <p>Última actualización: 24 de diciembre de 2026</p>
+
+    <h2>Finalidad única</h2>
+    <p>ZPathify es una extensión de navegador que permite a los desarrolladores seleccionar con un clic un elemento de la página web actual. Obtiene la ruta (path) e identificadores de ese elemento y genera un prompt listo para pegar, copiado al portapapeles, para pedir a un asistente de programación con IA que cambie exactamente ese elemento.</p>
+
+    <h2>Datos que lee la extensión</h2>
+    <p>Solo después de que abres la extensión y presionas "Select element":</p>
+    <ul>
+      <li><strong>Contenido del sitio web:</strong> el texto, el HTML y la URL de la página del elemento elegido, su XPath, selector CSS e ID, y el framework detectado.</li>
+      <li><strong>Actividad del usuario:</strong> tu clic en el elemento y las peticiones fetch/XHR de la página posteriores a ese clic, para identificar los endpoints de API relacionados.</li>
+    </ul>
+
+    <h2>Uso y almacenamiento de los datos</h2>
+    <ul>
+      <li>Se usan solo para mostrar el elemento capturado y generar el prompt.</li>
+      <li>El último elemento capturado y tus opciones del prompt se guardan localmente en tu dispositivo (<code>chrome.storage.local</code>). Una captura nueva reemplaza a la anterior. Al desinstalar la extensión se borran estos datos.</li>
+      <li>ZPathify no envía ningún dato a ningún servidor.</li>
+      <li>El prompt se copia a tu portapapeles. Si lo pegas en otro servicio, se aplica la política de privacidad de ese servicio. Revísalo antes: el texto de la página o las URL pueden contener información sensible.</li>
+    </ul>
+
+    <h2>Permisos</h2>
+    <ul>
+      <li><strong>activeTab:</strong> acceso a la pestaña actual solo cuando haces clic en la extensión y seleccionas un elemento. No accede a otras pestañas ni se ejecuta en segundo plano.</li>
+      <li><strong>scripting:</strong> inyecta el selector de elementos y la detección de tecnología en la pestaña activa. Todo el código va incluido en la extensión; no se ejecuta código remoto.</li>
+      <li><strong>storage:</strong> guarda localmente el último elemento capturado y tus opciones del prompt.</li>
+    </ul>
+
+    <h2>Compartición y uso limitado</h2>
+    <p>No vendemos ni transferimos datos de usuarios a terceros, no los usamos para fines ajenos a la finalidad única descrita y no los usamos para determinar solvencia ni para préstamos. El uso de la información cumple la <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data-faq">Política de datos de usuario de Chrome Web Store</a>, incluidos los requisitos de uso limitado.</p>
+
+    <h2>Cambios y contacto</h2>
+    <p>Los cambios a esta política se publican en esta página. Contacto: <a href="https://github.com/FredPizarro">github.com/FredPizarro</a>.</p>
+  </section>
+</body>
+</html>
